@@ -52,7 +52,7 @@ This project was built and tested using **MySQL Workbench**.
 
 I'm currently participating in the **Indian Data Club 21 Days SQL Challenge** and frequently share my progress on LinkedIn.
 
-* **LinkedIn Post:** [INSERT LINK TO YOUR LINKEDIN POST HERE]
+* **LinkedIn Post:** [www.linkedin.com/in/sathya-r-v-2ba818327](www.linkedin.com/in/sathya-r-v-2ba818327)
 * **My GitHub Profile:** [https://github.com/zylan07](https://github.com/zylan07)
 
 **#SQLWithIDC**
